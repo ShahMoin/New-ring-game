@@ -1,0 +1,8 @@
+{
+  "name": "Ring Puzzle 3D",
+  "description": "A relaxing 3D puzzle game where you align floating rings onto matching stands.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
